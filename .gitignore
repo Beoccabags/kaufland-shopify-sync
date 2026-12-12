@@ -1,0 +1,6 @@
+.env*
+!.env.example
+*.log
+.state/
+node_modules/
+.DS_Store

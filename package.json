@@ -1,0 +1,15 @@
+{
+  "name": "kaufland-shopify-sync",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "test": "node --test",
+    "sync": "node --env-file=.env index.js all",
+    "dry-run": "node --env-file=.env index.js all --dry-run",
+    "sync:orders": "node --env-file=.env index.js orders",
+    "sync:stock": "node --env-file=.env index.js stock",
+    "sync:tracking": "node --env-file=.env index.js tracking"
+  }
+}
